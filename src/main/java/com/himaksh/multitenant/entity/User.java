@@ -1,26 +1,27 @@
 package com.himaksh.multitenant.entity;
 
+import java.time.LocalDateTime;
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
-import jakarta.persistence.Table;
-import jakarta.persistence.EnumType;
-import jakarta.persistence.Enumerated;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
-
-import java.time.LocalDateTime;
+import jakarta.persistence.Table;
+import jakarta.persistence.UniqueConstraint;
 
 // Marks this class as a database entity
 @Entity
-@Table(name = "users") // Maps to users table
+@Table(name = "users", uniqueConstraints = @UniqueConstraint(columnNames={"tenant_id", "email"})) // Maps to users table
 public class User {
 
     @Id // Primary key
     @GeneratedValue(strategy = GenerationType.IDENTITY) // Auto-generates ID
-    private long id;
+    private Long id;
 
     @Column(nullable = false) // Name cannot be NULL
     private String name;
