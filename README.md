@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Multi-Tenant%20SaaS%20%26%20RBAC%20Engine&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=One%20backend.%20Many%20companies.%20Zero%20data%20mix-ups.&descAlignY=56&descSize=15)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Multi-Tenant%20SaaS%20and%20RBAC%20Engine&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=One%20backend.%20Many%20companies.%20Zero%20data%20mix-ups.&descAlignY=56&descSize=15)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=7C6CF0&center=true&vCenter=true&width=650&lines=Multi-Tenant+Architecture;Tenant-Scoped+Login;BCrypt+Password+Security;Java+25+%2B+Spring+Boot+4.2)](https://git.io/typing-svg)
 
