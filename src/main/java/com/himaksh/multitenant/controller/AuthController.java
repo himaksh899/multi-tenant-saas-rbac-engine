@@ -1,6 +1,8 @@
 
 package com.himaksh.multitenant.controller;
 
+import com.himaksh.multitenant.dto.LoginRequest;
+import com.himaksh.multitenant.dto.LoginResponse;
 // Data coming from frontend
 import com.himaksh.multitenant.dto.RegisterTenantRequest;
 
@@ -17,6 +19,8 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
+import com.himaksh.multitenant.dto.LoginRequest;
+import com.himaksh.multitenant.dto.LoginResponse;
 
 // Tells Spring this class handles API requests.
 // Returned Java objects are automatically converted into JSON.
@@ -51,5 +55,10 @@ public class AuthController {
         // Sends the request to AuthService for actual registration
         // Receives the response and returns it to the frontend
         return authService.registerTenant(request);
+    }
+
+    @PostMapping("/login")
+    public LoginResponse login(@Valid @RequestBody LoginRequest request) {
+        return authService.login(request);
     }
 }
